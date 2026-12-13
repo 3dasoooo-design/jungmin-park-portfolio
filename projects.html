@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="박정민(Jungmin Park) 실내건축 프로젝트 아카이브 — Spatial & Architecture, Exhibition & Commercial, Furniture & Narrative." />
+  <title>PROJECTS — JUNGMIN PARK</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=IBM+Plex+Mono:wght@300;400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== FIXED HEADER ===== -->
+  <header class="header" id="header">
+    <a href="index.html" class="header__logo">JUNGMIN PARK</a>
+    <nav class="header__nav" id="main-nav" aria-label="Main navigation">
+      <a href="about.html" class="header__link">ABOUT</a>
+      <a href="projects.html" class="header__link is-active">PROJECTS</a>
+      <a href="index.html#contact" class="header__link">CONTACT</a>
+    </nav>
+    <button class="header__menu-btn" id="menu-btn" aria-label="메뉴 열기" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- ===== PAGE HERO ===== -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero__grid">
+          <div>
+            <span class="section-eyebrow">SELECTED ARCHIVE · 2025—2026</span>
+            <h1 class="page-hero__title">PROJECTS</h1>
+          </div>
+          <p class="page-hero__subtitle">
+            공간 설계, 전시·상업 공간 디렉팅, 그리고 공간의 서사를 확장하는 가구 디자인·내러티브까지
+            실내건축학과 스튜디오 및 개인 작업을 아카이브합니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CATEGORY FILTER BAR ===== -->
+    <div class="container">
+      <div class="filter-bar" role="tablist" aria-label="Project categories">
+        <button class="filter-btn is-active" data-filter="all" role="tab">ALL (07)</button>
+        <button class="filter-btn" data-filter="spatial" role="tab">SPATIAL &amp; ARCHITECTURE (04)</button>
+        <button class="filter-btn" data-filter="exhibition" role="tab">EXHIBITION &amp; COMMERCIAL (02)</button>
+        <button class="filter-btn" data-filter="fabrication" role="tab">FURNITURE &amp; NARRATIVE (01)</button>
+      </div>
+
+      <!-- Rendered dynamically by js/main.js from js/projects-data.js -->
+      <div class="archive-list" id="archive-list"></div>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" data-header-theme="dark">
+    <div class="container">
+      <div class="footer__bottom" style="padding-top: 0;">
+        <a href="index.html" class="arch-link">← RETURN HOME</a>
+        <span>2026 © JUNGMIN PARK</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/projects-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
