@@ -86,21 +86,35 @@ window.PORTFOLIO_PROJECTS = [
     gallery: [
       {
         src: 'images/offprint-exhibition.jpg',
-        layout: 'wide',
+        layout: 'drawing',
         mono: false,
-        fig: 'FIG. 01',
-        caption: 'Cornerstone Space 3F–4F — Exhibition spatial planning and plinth alignment overview'
+        fig: 'FIG. 01 · EXHIBITION POSTER',
+        caption: 'OFFPRINT — 2026 가천대학교 실내건축학과 3학년 외부전시 공식 포스터 (코너스톤 스페이스, 11.19–11.23)'
       },
       {
-        src: 'images/offprint-exhibition.jpg',
-        layout: 'portrait',
-        mono: true,
-        fig: 'FIG. 02',
-        caption: 'Circulation & Booth Study — Monochrome spatial rhythm across 17 participating teams'
+        src: 'images/offprint/slip-archive-grid.jpg',
+        layout: 'natural',
+        mono: false,
+        fig: 'FIG. 02 · 18-TEAM ELECTRONIC SLIP ARCHIVE',
+        caption: 'QR 전자 영수증(SLIP) 전체 아카이브 — BRAND. 01 (PALACE)부터 BRAND. 18 (BANG&OLUFSEN)까지 18개 팀 통합 디지털 별쇄본'
+      },
+      {
+        src: 'images/offprint/slip-detail-trio.jpg',
+        layout: 'natural',
+        mono: false,
+        fig: 'FIG. 03 · SLIP DETAIL 01 (PALACE · DEDAR · B&O)',
+        caption: '전자 영수증(SLIP) 디테일 — 팀별 키워드, 공간 요소(ELEMENT), 아트워크 및 바코드 그래픽 시스템'
+      },
+      {
+        src: 'images/offprint/slip-detail-trio-2.jpg',
+        layout: 'natural',
+        mono: false,
+        fig: 'FIG. 04 · SLIP DETAIL 02 (HWAYO · PORTER · TEKLA)',
+        caption: '전자 영수증(SLIP) 디테일 — 하나의 편집적 그리드 안에서 각 브랜드의 고유한 물성과 서사를 담아낸 기록물'
       },
       {
         voidNote:
-          'DIRECTION / SCOPE SUMMARY\n\n01. 17개 팀(A/B/C반) 통합 웹 아카이브(GACHON.IA ARCHIVE) 및 팀별 QR 전자 영수증(SLIP) 시스템 구축\n02. 3F·4F 전체 부스 3D 배치 계획(SketchUp) 및 관람 동선 조율\n03. 11/17–18 반입 타임테이블(하차구역 A/B, EV 운반 버퍼), 출력물(리플릿·포스터) 및 오프닝 운영 총괄'
+          'DIRECTION / SCOPE SUMMARY\n\n01. 18개 팀(A/B/C반) 통합 웹 아카이브(GACHON.IA ARCHIVE) 및 팀별 QR 전자 영수증(SLIP) 시스템 구축\n02. 3F·4F 전체 부스 3D 배치 계획(SketchUp) 및 관람 동선 조율\n03. 11/17–18 반입 타임테이블(하차구역 A/B, EV 운반 버퍼), 출력물(리플릿·포스터) 및 오프닝 운영 총괄'
       }
     ]
   },
