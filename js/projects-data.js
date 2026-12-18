@@ -8,47 +8,117 @@ window.PORTFOLIO_PROJECTS = [
     id: 'ageing-in-place',
     index: '01',
     yearShort: "'26",
-    titleKo: 'Ageing in Place — 두 번째 삶을 위한 집',
+    titleKo: 'Ageing in Place — 두 번째 삶,',
     titleEn: 'AGEING IN PLACE',
-    displayTitle: 'AGEING IN PLACE',
+    displayTitle: 'AGEING IN PLACE — 두 번째 삶,',
     oneLiner: 'FILLING THE SECOND CHAPTER OF LIFE — RESIDENTIAL IMPROVEMENT FOR COMFORT, HOBBY, AND MEMORY.',
     categoryKey: 'spatial',
     categoryLabel: 'Spatial & Architecture',
-    tags: ['AGEING IN PLACE', 'RESIDENTIAL IMPROVEMENT', 'USER INTERVIEW', 'SPATIAL REORGANIZATION'],
-    heroImage: '',
+    tags: ['AGEING IN PLACE', '2026 P-실무 프로젝트', 'RESIDENTIAL IMPROVEMENT', 'BEFORE & AFTER'],
+    heroImage: 'images/ageing-in-place/hero.jpg',
     meta: {
-      type: '주거환경개선 프로젝트 (Ageing in Place)',
-      date: '2026',
-      location: '주거환경개선 대상 세대 (이미지·도면 추후 추가)',
-      tools: 'AutoCAD, SketchUp, Site Survey, User Interview',
-      role: '사전 인터뷰, 현황 문제점 진단, 공간 재배치 및 가구 계획'
+      type: '2026 P-실무 프로젝트 · 주거환경개선 (2조)',
+      date: '2026.11 – 2026.12',
+      location: '주거환경개선 대상 세대 (안방 · 부엌 · 거실 · 옷방 · 현관)',
+      tools: 'AutoCAD, SketchUp, Site Survey, User Interview, On-Site Styling',
+      role: '2조 — 사전 인터뷰, 현황 문제 진단, 평면·가구 계획 및 현장 시공·세팅'
     },
     summary:
-      '투병 이후 ‘두 번째 삶’을 마주한 어르신의 주거 공간을 대상으로, 최소한의 기능만 채워져 있던 집을 휴식·취미·추억이 자연스럽게 공존하는 일상의 공간으로 재구성한 주거환경개선 프로젝트입니다.',
+      '2026 P-실무 프로젝트(2조)로 진행한 주거환경개선 작업입니다. 투병 이후 ‘두 번째 삶’을 마주한 어르신의 집을 대상으로, 안방·부엌·거실·옷방·현관의 동선과 가구를 전면 재구성해 휴식과 취미(기타), 소중한 기억(담금주)이 자연스럽게 살아 숨 쉬는 공간으로 완성했습니다.',
     customSections: [
       {
         num: '01',
         en: 'PROBLEM IDENTIFICATION',
         ko: '문제점 확인',
-        text: '어르신의 집은 겉으로 보기에 불필요한 장식 없이 정갈하고 실용적인 상태였지만, 생활에 꼭 필요한 최소한의 기능만 겨우 충족된 채 마음을 놓고 기댈 여유가 보이지 않았습니다. 바깥에서는 복지관 프로그램과 사람들과의 교류에 적극적이고 활기찬 일상을 보내시는 반면, 하루를 마무리하는 집은 투병 이후 새로 마주한 ‘두 번째 삶’의 활기를 이어받지 못한 빈 공간에 가까웠습니다. 특히 가장 오래 머무는 안방은 습관처럼 켜 둔 TV와 겨우 몸을 뉘는 좁은 자리로 꽉 막힌 정물화 같은 인상이었고, 오랜 취미였던 기타와 첫 번째 삶의 소중한 추억이 담긴 담금주는 제자리를 찾지 못한 채 방과 주방의 구석에 밀려나 있었습니다.'
+        text: '처음 방문한 어르신의 집은 불필요한 장식 없이 정갈했지만, 최소한의 기능만 충족된 채 하루 끝에 마음을 놓고 기댈 여유가 부족했습니다. 바깥에서는 복지관 활동과 사람들과의 교류에 활기차신 반면, 집은 투병 이후 새로 마주한 ‘두 번째 삶’의 활기를 이어받지 못한 빈 공간 같았습니다. 공간별로는 ① 안방에 대형 옷장과 TV, 좁은 잠자리가 몰려 꽉 찬 정물화 같았고 오랜 취미인 기타는 구석에 밀려나 있었으며, ② 부엌 식탁 주변은 물건들이 쌓여 식사와 휴식에 집중하기 어려웠습니다. ③ 현관·복도와 거실은 생활용품과 수납물이 뒤섞여 쾌적함이 떨어졌고, ④ 옷방 역시 의류·도구·건조대·행거가 밀집되어 수납 효율이 크게 떨어지는 상태였습니다.'
       },
       {
         num: '02',
         en: 'IMPROVEMENT DIRECTION',
         ko: '개선 방향성 탐구',
-        text: '사전 인터뷰에서 가장 깊게 남은 키워드인 ‘두 번째 삶’에서 출발해, 잠시 머물다 나가는 집이 아니라 앞으로의 시간을 편안히 채워나갈 수 있는 공간을 목표로 삼았습니다. 첫째, 안방의 가구 배치와 동선을 처음부터 다시 그려 좁게 갇힌 시야를 열고, 아무것도 하지 않아도 마음이 놓이는 넉넉한 휴식처로 전환하고자 했습니다. 둘째, 구석에 밀려나 있던 기타를 일상의 동선 안으로 끌어들여 문득 생각났을 때 가장 가까운 곳에서 자연스럽게 손이 닿도록 계획했습니다. 셋째, 지난 세월의 보물인 담금주를 숨기거나 정리해 버리지 않고 주방과 거실의 시선이 머무는 자리에 드러내어, 집에 찾아오는 이들과 자연스럽게 이야기를 나눌 수 있는 계기를 만들고자 했습니다. 마지막으로 새로운 가구들이 공간의 주인공이 되지 않고 어르신의 새로운 하루를 가장 또렷하게 담아내는 ‘하얀 캔버스’가 되도록 밝고 깨끗한 화이트 톤으로 색감을 통일하는 방향을 잡았습니다.'
+        text: '사전 인터뷰의 핵심 키워드인 ‘두 번째 삶’을 중심으로, 잠시 머무는 집이 아니라 앞으로의 시간을 편안히 채워갈 공간을 목표로 삼았습니다. 전체 톤은 따뜻하고 편안한 아이보리·베이지를 바탕에 두고 밝은 오크와 짙은 우드 톤을 조화롭게 배색했습니다. ① 안방은 대형 옷장을 옷방으로 옮겨 시야와 동선을 열고, 저상형 오크 침대·그린 1인용 패브릭 쇼파·무드 램프·원목 블라인드를 배치해 기타를 일상 가까이로 끌어왔습니다. ② 부엌은 가구가 주인공이 되지 않도록 화이트 톤(크림화이트 식탁 매트·화이트 미닫이 수납장·직사각 선반)으로 통일해 ‘하얀 캔버스’를 만들었습니다. ③ 거실·현관에는 자작나무 담금주 전용 수납장과 배전함 가리개·자석 우산꽂이·저소음 벽시계를 배치해 추억을 드러내고, ④ 옷방은 오크화이트 벤치 수납장과 3단 철제 다용도랙으로 생활 수납과 전시 영역의 역할을 명확히 분리했습니다.'
       },
       {
         num: '03',
         en: 'IMPROVEMENT OUTCOME',
         ko: '개선 결과',
-        text: '동선과 가구 배치의 재조율을 통해 안방은 단순히 잠만 자는 최소한의 방에서 언제든 편하게 기대어 TV를 보며 온전히 쉬어갈 수 있는 여유로운 휴식처로 바뀌었습니다. 기타는 언제든 편하게 앉아 연주할 수 있는 분명한 제자리를 얻어 멈춰 있던 취미가 자연스럽게 일상으로 돌아왔으며, 담금주 전용 공간을 비롯해 보여주고 싶은 소중한 것들과 생활 수납의 자리를 명확히 나누어 공간마다 분명한 이름과 역할을 부여했습니다. 물건들이 제자리를 찾자 공간에 질서와 편리함이 생겼고, 밝고 단정한 화이트 톤의 배경 위에서 어르신의 두 번째 삶이 자연스럽게 색을 채워 나갈 수 있는 든든한 바탕을 완성했습니다.'
+        text: '안방은 잠만 자는 최소한의 공간에서 벗어나, 편히 기대어 TV를 보거나 그린 쇼파에 앉아 언제든 기타를 연주할 수 있는 넉넉한 휴식처로 탈바꿈했습니다. 부엌은 밝고 정돈된 화이트 톤의 배경 위에서 식사와 일상에 집중할 수 있는 여유를 되찾았고, 주방 구석에 밀려나 있던 담금주는 거실 시선이 자연스럽게 머무는 자작나무 수납장 위에 자리 잡아 어르신의 지난 세월과 이야기를 방문객과 나누는 중심 오브제가 되었습니다. 옷방과 현관 역시 물건마다 분명한 제자리를 찾으며 질서와 편리함을 회복했고, 11–12월 현관 누수 경과까지 점검하며 어르신의 두 번째 삶을 든든히 받쳐주는 주거 환경을 완성했습니다.'
       }
     ],
     gallery: [
       {
+        src: 'images/ageing-in-place/plan.jpg',
+        layout: 'drawing-wide',
+        mono: false,
+        fig: 'FIG. 01 · IMPROVED FLOOR PLAN',
+        caption: '개선 평면도 — 1. 안방 · 2. 부엌 · 3. 옷방 · 4. 화장실 · 5. 현관 가구 재배치 및 동선 계획'
+      },
+      {
+        src: 'images/ageing-in-place/bedroom-before.jpg',
+        layout: 'drawing',
+        mono: false,
+        fig: 'FIG. 02 · BEDROOM [BEFORE]',
+        caption: '안방 개선 전 — 대형 옷장과 좁은 자리, 방 한구석에 밀려나 있던 기타'
+      },
+      {
+        src: 'images/ageing-in-place/hero.jpg',
+        layout: 'drawing',
+        mono: false,
+        fig: 'FIG. 03 · BEDROOM [AFTER] — GUITAR & REST',
+        caption: '안방 개선 후 — 저상형 오크 침대, 그린 1인용 쇼파, 무드 램프와 함께 일상의 자리로 돌아온 기타'
+      },
+      {
+        src: 'images/ageing-in-place/bedroom-after-tv.jpg',
+        layout: 'natural',
+        mono: false,
+        fig: 'FIG. 04 · BEDROOM [AFTER] — WOOD BLINDS & CONSOLE',
+        caption: '안방 개선 후 — 원목 오동나무 블라인드와 따뜻한 조명, 기존 고가구 TV장의 조화'
+      },
+      {
+        src: 'images/ageing-in-place/kitchen-before.jpg',
+        layout: 'portrait',
+        mono: false,
+        fig: 'FIG. 05 · KITCHEN [BEFORE]',
+        caption: '부엌 개선 전 — 식탁 주변으로 물건이 쌓여 어수선했던 식사 공간'
+      },
+      {
+        src: 'images/ageing-in-place/kitchen-after.jpg',
+        layout: 'portrait',
+        mono: false,
+        fig: 'FIG. 06 · KITCHEN [AFTER] — WHITE CANVAS',
+        caption: '부엌 개선 후 — 크림화이트 매트와 화이트 슬라이딩 수납장·벽 선반으로 정돈한 하얀 캔버스'
+      },
+      {
+        src: 'images/ageing-in-place/living-before.jpg',
+        layout: 'portrait',
+        mono: false,
+        fig: 'FIG. 07 · ENTRY & LIVING [BEFORE]',
+        caption: '현관·거실 개선 전 — 생활용품과 수납물이 뒤섞여 혼잡했던 복도 및 현관'
+      },
+      {
+        src: 'images/ageing-in-place/living-after-liquor.jpg',
+        layout: 'portrait',
+        mono: false,
+        fig: 'FIG. 08 · LIVING [AFTER] — BIRCH LIQUOR CABINET',
+        caption: '거실 개선 후 — 시선이 머무는 자리에 배치한 자작나무 담금주 전용 수납장과 배전함 가리개'
+      },
+      {
+        src: 'images/ageing-in-place/closet-before.jpg',
+        layout: 'landscape',
+        mono: false,
+        fig: 'FIG. 09 · DRESSING ROOM [BEFORE]',
+        caption: '옷방 개선 전 — 의류·생활용품·도구가 뒤섞여 활용도가 낮았던 수납 공간'
+      },
+      {
+        src: 'images/ageing-in-place/closet-after.jpg',
+        layout: 'landscape',
+        mono: false,
+        fig: 'FIG. 10 · DRESSING ROOM [AFTER] — ORGANIZED STORAGE',
+        caption: '옷방 개선 후 — 안방 옷장 이전 배치, 오크화이트 벤치 수납장 및 3단 철제 다용도랙으로 질서 회복'
+      },
+      {
         voidNote:
-          'REFLECTION / 두 번째 삶을 위한 바탕\n\n집을 바꾼다는 것은 단순히 낡은 가구를 새것으로 교체하는 작업이 아니다. 그 안에서 살아가는 사람이 자신의 시간을 대하는 태도를 조용히 응원하는 일에 가깝다.\n비어 있던 여백에 휴식과 취미, 그리고 소중한 추억의 자리를 하나씩 채워 넣으며 공간이 한 사람의 일상을 어떻게 바꿀 수 있는지 배웠다.\n\n* 현장 사진 및 전·후 도면 아카이브는 추후 업데이트 예정입니다.'
+          'REFLECTION / 두 번째 삶을 위한 바탕\n\n집을 바꾼다는 것은 단순히 낡은 가구를 새것으로 교체하는 작업이 아니다. 그 안에서 살아가는 사람이 자신의 시간을 대하는 태도를 조용히 응원하는 일에 가깝다.\n비어 있던 여백에 휴식과 취미, 그리고 소중한 추억의 자리를 하나씩 채워 넣으며 공간이 한 사람의 일상을 어떻게 바꿀 수 있는지 배웠다.'
       }
     ]
   },
@@ -68,7 +138,7 @@ window.PORTFOLIO_PROJECTS = [
       type: 'Exhibition Direction (2026 3학년 외부전시 총괄)',
       date: '2026.11.19 – 2026.11.23',
       location: '코너스톤 스페이스 (서울 성동구 동일로43길 25, 3F–4F)',
-      tools: 'SketchUp, AutoCAD, Web (GACHON.IA ARCHIVE), QR Electronic Slip, InDesign',
+      tools: 'SketchUp, AutoCAD, Web (GACHON.IA ARCHIVE), QR Electronic Slip, Illustrator',
       role: 'Exhibition Director (전시 기획, 디지털 아카이브 개발, 공간 배치, 현장 운영 총괄)'
     },
     summary:
@@ -85,7 +155,7 @@ window.PORTFOLIO_PROJECTS = [
     },
     gallery: [
       {
-        src: 'images/offprint-exhibition.jpg',
+        src: 'images/offprint/poster-halftone.jpg',
         layout: 'drawing',
         mono: false,
         fig: 'FIG. 01 · EXHIBITION POSTER',
@@ -572,7 +642,7 @@ window.PORTFOLIO_PROJECTS = [
       type: '개념 가구 디자인 & 카탈로그 내러티브 기획 (실내건축종합설계4 연계)',
       date: '2026.10 – 2026.11',
       location: '《苧 ; 너머 (덧 — DEDAR)》 공간 연계 가구 컬렉션',
-      tools: 'SketchUp, Enscape, Photoshop, InDesign',
+      tools: 'SketchUp, Enscape, Photoshop, Illustrator',
       role: 'Team C — 이새영, 박정민 (가구 형태 디자인, 물성 연구 및 카탈로그 내러티브 기획)'
     },
     summary:

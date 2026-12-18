@@ -1256,7 +1256,7 @@ button {
 /* Tools Grid (Single-Row Interactive Icon Cards) */
 .tools-grid {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   border-top: 1px solid var(--line-light);
   border-left: 1px solid var(--line-light);
 }
